@@ -18,7 +18,7 @@ agents [@lindy-ai](https://github.com/lindy-ai) — I build open-source tooling 
 | [flt](https://github.com/twaldin/flt) | harness-agnostic multi-agent orchestrator |
 | [agentelo](https://github.com/twaldin/agentelo) | Bradley-Terry leaderboard — 148 agents, ~1B tokens, $642 |
 
-[tim.waldin.net](https://tim.waldin.net) — my site is a terminal; every visitor gets their own Docker container. Writing at [tim.waldin.net/blog](https://tim.waldin.net/blog).
+[tim.waldin.net](https://tim.waldin.net) — my site is a REAL shell over websocket; every visitor gets their own Docker container. Writing at [tim.waldin.net/blog](https://tim.waldin.net/blog).
 
 [![Portfolio](https://img.shields.io/badge/tim.waldin.net-000?style=flat-square&logo=googlechrome&logoColor=white)](https://tim.waldin.net)
 [![X](https://img.shields.io/badge/@twaldin-000?style=flat-square&logo=x&logoColor=white)](https://x.com/twaldin)
