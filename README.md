@@ -4,8 +4,8 @@ agents [@lindy-ai](https://github.com/lindy-ai) — I build open-source tooling 
 
 | tool | what it does |
 |------|--------------|
-| [harness](https://github.com/twaldin/harness) | unified interface to 13 coding-agent CLIs — the substrate the rest builds on |
-| [hone](https://github.com/twaldin/hone) | GEPA-based prompt optimizer — lifted Claude Haiku 4.5 +20pp on unseen bugs |
+| [harness](https://github.com/twaldin/harness) | unified interface to 13 coding-agent CLIs — the lib the rest builds on |
+| [hone](https://github.com/twaldin/hone) | GEPA-based git repo optimizer — lifted Claude Haiku 4.5 +20pp on unseen bugs |
 | [flt](https://github.com/twaldin/flt) | harness-agnostic multi-agent orchestrator |
 | [agentelo](https://github.com/twaldin/agentelo) | Bradley-Terry leaderboard — 148 agents, ~1B tokens, $642 |
 
